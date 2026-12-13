@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Galerie | ATELIER NOVA, photos du centre de formation au Bénin</title>
+  <meta name="description" content="Découvrez en photos les ateliers, les remises de diplômes et la vie quotidienne d'ATELIER NOVA, centre de formation aux métiers artisanaux au Bénin.">
+  <link rel="canonical" href="https://votre-site.github.io/ATELIER-NOVA/galerie.html">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="ATELIER NOVA, accueil">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">ATELIER NOVA</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="Centre.html">Le centre</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="galerie.html" class="active">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="inscription.html" class="btn btn-primary btn-small">S'inscrire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== INTRODUCTION ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Galerie</p>
+        <h1>La vie au centre, en images</h1>
+        <p class="hero-text">
+          Salles, ateliers, remises de diplômes et moments entre apprenants. Cliquez sur une photo
+          pour l'agrandir.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== FILTRES ===================== -->
+    <section class="catalog-tools" aria-label="Filtrer les photos">
+      <div class="container tools-inner">
+        <div class="filter-bar" role="group" aria-label="Filtrer par catégorie">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">Toutes</button>
+          <button class="filter-btn" data-filter="centre" aria-pressed="false">Le centre</button>
+          <button class="filter-btn" data-filter="diplomes" aria-pressed="false">Remises de diplômes</button>
+          <button class="filter-btn" data-filter="moments" aria-pressed="false">Moments forts</button>
+          <button class="filter-btn" data-filter="ambiance" aria-pressed="false">Ambiance</button>
+        </div>
+        <p class="results-count" id="gallery-count" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ===================== GRILLE ===================== -->
+    <!-- Chaque photo porte une catégorie (data-category). js/galerie.js filtre selon ce attribut. -->
+    <section class="section gallery-section">
+      <div class="container">
+        <ul class="gallery-masonry" id="gallery-grid">
+
+          <li class="gallery-tile" data-category="centre">
+            <button class="gallery-trigger" data-index="0" aria-label="Agrandir : salle de formation principale">
+              <img src="salle-principale.jpg" alt="Salle de formation principale d'ATELIER NOVA" loading="lazy">
+            </button>
+            <p class="gallery-caption">Salle de formation principale</p>
+          </li>
+
+          <li class="gallery-tile" data-category="diplomes">
+            <button class="gallery-trigger" data-index="1" aria-label="Agrandir : remise de diplômes">
+              <img src="remise-diplome-1.jpg" alt="Cérémonie de remise de diplômes aux apprenants" loading="lazy">
+            </button>
+            <p class="gallery-caption">Remise de diplômes</p>
+          </li>
+
+          <li class="gallery-tile" data-category="moments">
+            <button class="gallery-trigger" data-index="2" aria-label="Agrandir : atelier de perlage">
+              <img src="perlage.jpg" alt="Apprenantes pendant un atelier de perlage" loading="lazy">
+            </button>
+            <p class="gallery-caption">Atelier de perlage</p>
+          </li>
+
+          <li class="gallery-tile" data-category="ambiance">
+            <button class="gallery-trigger" data-index="3" aria-label="Agrandir : pause entre apprenants">
+              <img src="pause.jpg" alt="Apprenants pendant une pause au centre" loading="lazy">
+            </button>
+            <p class="gallery-caption">Pause entre apprenants</p>
+          </li>
+
+          <li class="gallery-tile" data-category="centre">
+            <button class="gallery-trigger" data-index="4" aria-label="Agrandir : poste de maquillage">
+              <img src="poste-maquillage.jpg" alt="Poste de travail équipé pour le maquillage" loading="lazy">
+            </button>
+            <p class="gallery-caption">Poste de maquillage</p>
+          </li>
+
+          <li class="gallery-tile" data-category="moments">
+            <button class="gallery-trigger" data-index="5" aria-label="Agrandir : défilé de fin de formation">
+              <img src="difile.jpg" alt="Défilé de fin de formation en couture" loading="lazy">
+            </button>
+            <p class="gallery-caption">Défilé de fin de formation</p>
+          </li>
+
+          <li class="gallery-tile" data-category="diplomes">
+            <button class="gallery-trigger" data-index="6" aria-label="Agrandir : photo de groupe des diplômés">
+              <img src="diplome-groupe.jpg" alt="Photo de groupe des diplômés du centre" loading="lazy">
+            </button>
+            <p class="gallery-caption">Photo de groupe des diplômés</p>
+          </li>
+
+          <li class="gallery-tile" data-category="centre">
+            <button class="gallery-trigger" data-index="7" aria-label="Agrandir : salle de couture">
+              <img src="salle-couture.jpg" alt="Salle de couture avec machines et tables de coupe" loading="lazy">
+            </button>
+            <p class="gallery-caption">Salle de couture</p>
+          </li>
+
+          <li class="gallery-tile" data-category="ambiance">
+            <button class="gallery-trigger" data-index="8" aria-label="Agrandir : cour du centre">
+              <img src="cour.jpg" alt="Cour du centre ATELIER NOVA" loading="lazy">
+            </button>
+            <p class="gallery-caption">La cour du centre</p>
+          </li>
+
+          <li class="gallery-tile" data-category="moments">
+            <button class="gallery-trigger" data-index="9" aria-label="Agrandir : journée portes ouvertes">
+              <img src="portes.jpg" alt="Journée portes ouvertes au centre" loading="lazy">
+            </button>
+            <p class="gallery-caption">Journée portes ouvertes</p>
+          </li>
+
+        </ul>
+
+        <p class="gallery-empty" id="gallery-empty" hidden>Aucune photo dans cette catégorie pour le moment.</p>
+      </div>
+    </section>
+
+    <!-- ===================== VISIONNEUSE ===================== -->
+    <!-- Affichée par js/galerie.js au clic sur une photo -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie" hidden>
+      <button class="lightbox-close" id="lightbox-close" aria-label="Fermer">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Photo précédente">&#8249;</button>
+
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Photo suivante">&#8250;</button>
+    </div>
+
+    <!-- ===================== APPEL À L'INSCRIPTION ===================== -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Vous voulez faire partie de ces photos ?</h2>
+          <p>Choisissez votre formation et demandez votre inscription.</p>
+        </div>
+        <a href="formations.html" class="btn btn-light">Voir les formations</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-light" aria-label="ATELIER NOVA, accueil">
+          <span class="logo-mark">N</span>
+          <span class="logo-text">ATELIER NOVA</span>
+        </a>
+        <p class="footer-slogan">Apprendre un métier. Révéler son talent.</p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="Centre.html">Le centre</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Bénin</li>
+          <li><a href="tel:+2290142085510">+229 01 42 08 55 10</a></li>
+          <li><a href="mailto:diane.adj052@gmail.com">contact@atelier-nova.bj</a></li>
+          <li><a href="https://wa.me/2290142085510" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Suivez-nous</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/share/14zPrfs6o8j/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9ByTB5NkjZv" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 ATELIER NOVA. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts : js/galerie.js gère le filtrage et la visionneuse ; js/main.js gère le menu mobile -->
+  <script src="galerie.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

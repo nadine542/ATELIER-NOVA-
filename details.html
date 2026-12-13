@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO : le titre et la description sont mis à jour par js/formations.js -->
+  <title>Détails de la formation | ATELIER NOVA</title>
+  <meta name="description" content="Programme, durée, coût, compétences acquises et conditions d'admission de la formation ATELIER NOVA.">
+  <link rel="canonical" href="https://votre-site.github.io/ATELIER-NOVA/details.html">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="ATELIER NOVA, accueil">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">ATELIER NOVA</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href= "Centre.html">Le centre</a></li>
+          <li><a href="formations.html" class="active">Formations</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="inscription.html" class="btn btn-primary btn-small">S'inscrire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Fil d'Ariane -->
+    <nav class="breadcrumb container" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li aria-current="page" id="breadcrumb-current">Formation</li>
+      </ol>
+    </nav>
+
+    <!-- Message affiché si l'identifiant est inconnu -->
+    <section class="container not-found" id="not-found" hidden>
+      <h1>Formation introuvable</h1>
+      <p>Cette formation n'existe pas ou n'est plus proposée.</p>
+      <a href="formations.html" class="btn btn-outline">Voir toutes les formations</a>
+    </section>
+
+    <!-- Contenu rempli par js/formations.js -->
+    <article class="course-detail" id="course-detail">
+
+      <!-- En-tête : photo principale, nom, domaine, prix -->
+      <section class="detail-hero">
+        <div class="container detail-hero-inner">
+          <figure class="detail-image">
+            <img id="detail-image" src="assets/images/placeholder.jpg" alt="" loading="eager">
+          </figure>
+
+          <div class="detail-summary">
+            <span class="badge" id="detail-domain">Domaine</span>
+            <h1 id="detail-title">Nom de la formation</h1>
+            <p class="detail-description" id="detail-description">Description de la formation.</p>
+
+            <ul class="detail-facts">
+              <li>
+                <span class="fact-label">Durée</span>
+                <strong id="detail-duration">8 semaines</strong>
+              </li>
+              <li>
+                <span class="fact-label">Coût</span>
+                <strong id="detail-price">100 000 FCFA</strong>
+              </li>
+              <li>
+                <span class="fact-label">Inscriptions</span>
+                <strong id="detail-status">Ouvertes</strong>
+              </li>
+            </ul>
+
+            <div class="detail-actions">
+              <a href="inscription.html" class="btn btn-primary" id="detail-register">S'inscrire à cette formation</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contenu détaillé -->
+      <section class="section detail-body">
+        <div class="container detail-grid">
+
+          <div class="detail-main">
+
+            <section class="detail-block">
+              <h2>Objectifs pédagogiques</h2>
+              <ul class="check-list" id="detail-objectives">
+                <!-- Rempli par JavaScript -->
+              </ul>
+            </section>
+
+            <section class="detail-block">
+              <h2>Programme détaillé</h2>
+              <ol class="program-list" id="detail-program">
+                <!-- Rempli par JavaScript : module, contenu, durée -->
+              </ol>
+            </section>
+
+            <section class="detail-block">
+              <h2>Compétences acquises à la fin</h2>
+              <ul class="check-list" id="detail-skills">
+                <!-- Rempli par JavaScript -->
+              </ul>
+            </section>
+
+          </div>
+
+          <aside class="detail-side">
+
+            <div class="side-card">
+              <h3>Matériel nécessaire</h3>
+              <ul id="detail-materials" class="plain-list">
+                <!-- Rempli par JavaScript, ou masqué si non applicable -->
+              </ul>
+            </div>
+
+            <div class="side-card">
+              <h3>Conditions d'admission</h3>
+              <ul id="detail-admission" class="plain-list">
+                <!-- Rempli par JavaScript -->
+              </ul>
+            </div>
+
+            <div class="side-card side-card-accent">
+              <h3>Prochaines sessions</h3>
+              <ul id="detail-sessions" class="plain-list">
+                <!-- Rempli par JavaScript, ou message « Dates à venir » -->
+              </ul>
+              <a href="inscription.html" class="btn btn-primary btn-block" id="detail-register-side">S'inscrire</a>
+            </div>
+
+          </aside>
+        </div>
+      </section>
+
+      <!-- Formations liées -->
+      <section class="section related">
+        <div class="container">
+          <header class="section-header">
+            <h2>Vous pourriez aussi aimer</h2>
+          </header>
+          <div class="grid grid-3" id="detail-related">
+            <!-- Rempli par JavaScript : trois formations du même domaine -->
+          </div>
+        </div>
+      </section>
+
+    </article>
+
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-light" aria-label="ATELIER NOVA, accueil">
+          <span class="logo-mark">N</span>
+          <span class="logo-text">ATELIER NOVA</span>
+        </a>
+        <p class="footer-slogan">Apprendre un métier. Révéler son talent.</p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="Centre.html">Le centre</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Bénin</li>
+          <li><a href="tel:+2290142085510">+229 01 42 08 55 10</a></li>
+          <li><a href="mailto:diane.adj052@gmail.com">contact@atelier-nova.bj</a></li>
+          <li><a href="https://wa.me/2290142085510" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Suivez-nous</h4>
+        <ul>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9ByTB5NkjZv" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9ByTB5NkjZv" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 ATELIER NOVA. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts : formations.js lit l'identifiant dans l'URL et remplit la page -->
+  <script src="formations.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

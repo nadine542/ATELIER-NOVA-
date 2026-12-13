@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Inscription | ATELIER NOVA, formations artisanales au Bénin</title>
+  <meta name="description" content="Demandez votre inscription à une formation ATELIER NOVA en quelques étapes. Votre demande est transmise directement par WhatsApp.">
+  <link rel="canonical" href="ATELIER-NOVA/inscription.html">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="ATELIER NOVA, accueil">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">ATELIER NOVA</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="Centre.html">Le centre</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="inscription.html" class="btn btn-primary btn-small active">S'inscrire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== INTRODUCTION ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Inscription</p>
+        <h1>Demandez votre inscription</h1>
+        <p class="hero-text">
+          Remplissez le formulaire ci-dessous. Votre demande est préparée dans un message WhatsApp
+          que vous n'avez plus qu'à envoyer : notre équipe vous répond ensuite pour confirmer
+          votre inscription. Aucun paiement n'est demandé en ligne.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== FORMULAIRE ===================== -->
+    <section class="section form-section">
+      <div class="container form-layout">
+
+        <form class="registration-form" id="registration-form" novalidate>
+
+          <!-- Étape 1 : identité -->
+          <fieldset class="form-group">
+            <legend>Vos informations</legend>
+
+            <div class="form-row">
+  <div class="form-field">
+ <label for="nom">Nom <span class="required" aria-hidden="true">*</span></label>
+ <input type="text" id="nom" name="nom" autocomplete="family-name" required>
+  <p class="field-error" id="nom-error" role="alert" hidden></p>
+              </div>
+
+        <div class="form-field">
+  <label for="prenoms">Prénoms <span class="required" aria-hidden="true">*</span></label>
+ <input type="text" id="prenoms" name="prenoms" autocomplete="given-name" required>
+  <p class="field-error" id="prenoms-error" role="alert" hidden></p>
+              </div>
+            </div>
+
+     <div class="form-row">
+      <div class="form-field">
+   <label for="telephone">Téléphone <span class="required" aria-hidden="true">*</span></label>
+  <input type="tel" id="telephone" name="telephone" placeholder="Ex. 01 97 00 00 00" autocomplete="tel" required>
+   <p class="field-error" id="telephone-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+  <label for="whatsapp">Numéro WhatsApp <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="Si différent du téléphone" autocomplete="tel">
+                <p class="field-hint">Laissez vide si c'est le même numéro.</p>
+                <p class="field-error" id="whatsapp-error" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="email">E-mail <span class="optional">(facultatif)</span></label>
+              <input type="email" id="email" name="email" autocomplete="email">
+              <p class="field-error" id="email-error" role="alert" hidden></p>
+            </div>
+          </fieldset>
+
+          <!-- Étape 2 : formation -->
+          <fieldset class="form-group">
+            <legend>Votre formation</legend>
+
+            <div class="form-field">
+              <label for="formation">Formation souhaitée <span class="required" aria-hidden="true">*</span></label>
+              <!-- Options générées par js/formations.js à partir du fichier de données.
+                   La valeur est présélectionnée si la page est ouverte avec ?id= ou ?formation=. -->
+              <select id="formation" name="formation" required>
+                <option value="">Choisissez une formation ou un pack</option>
+              </select>
+              <p class="field-error" id="formation-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message complémentaire <span class="optional">(facultatif)</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Une question, une disponibilité, une précision…"></textarea>
+            </div>
+          </fieldset>
+
+          <!-- Consentement -->
+          <div class="form-field form-consent">
+            <label class="checkbox-label">
+              <input type="checkbox" id="consent" name="consent" required>
+              <span>J'accepte que ATELIER NOVA utilise les informations transmises pour traiter ma demande d'inscription.</span>
+            </label>
+            <p class="field-error" id="consent-error" role="alert" hidden></p>
+          </div>
+
+          <!-- Actions -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-block">Préparer mon message WhatsApp</button>
+            <p class="form-note">Vous serez redirigé vers WhatsApp avec votre demande déjà rédigée. Vérifiez-la, puis envoyez-la.</p>
+          </div>
+
+        </form>
+
+        <!-- Récapitulatif de la formation sélectionnée -->
+        <aside class="form-aside" aria-label="Formation sélectionnée">
+          <div class="side-card side-card-accent" id="selected-course" hidden>
+            <span class="badge" id="selected-domain">Domaine</span>
+            <h3 id="selected-title">Formation</h3>
+            <ul class="detail-facts-compact">
+              <li><span class="fact-label">Durée</span> <strong id="selected-duration">X semaines</strong></li>
+              <li><span class="fact-label">Coût</span> <strong id="selected-price">XX XXX FCFA</strong></li>
+            </ul>
+            <a href="details.html" class="link-arrow" id="selected-link">Voir les détails de la formation</a>
+          </div>
+
+          <div class="side-card">
+            <h3>Besoin d'aide ?</h3>
+            <p>Si vous hésitez sur le choix d'une formation, écrivez-nous directement sur WhatsApp.</p>
+            <a href="https://wa.me/2290142085510" class="btn btn-outline btn-block" target="_blank" rel="noopener">Nous écrire sur WhatsApp</a>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ===================== CONFIRMATION ===================== -->
+    <!-- Affichée par js/formations.js une fois le message WhatsApp ouvert -->
+    <section class="container confirmation" id="confirmation" hidden>
+      <div class="confirmation-card">
+        <h2>Votre demande est prête</h2>
+        <p>Votre message WhatsApp a été préparé. Si rien ne s'est ouvert, cliquez sur le lien ci-dessous.</p>
+        <a href="https://wa.me/2290142085510" class="btn btn-primary" id="whatsapp-link" target="_blank" rel="noopener">Ouvrir WhatsApp</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-light" aria-label="ATELIER NOVA, accueil">
+          <span class="logo-mark">N</span>
+          <span class="logo-text">ATELIER NOVA</span>
+        </a>
+        <p class="footer-slogan">Apprendre un métier. Révéler son talent.</p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="Centre.html">Le centre</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Bénin</li>
+          <li><a href="tel:+2290142085510">+229 01 42 08 55 10</a></li>
+          <li><a href="mailto:diane.adj052@gmail.com">contact@atelier-nova.bj</a></li>
+          <li><a href="https://wa.me/2290142085510" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Suivez-nous</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/share/14zPrfs6o8j/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9ByTB5NkjZv" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 ATELIER NOVA. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts : formations.js remplit la liste, lit ?id= et génère le message WhatsApp -->
+  <script src="formations.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

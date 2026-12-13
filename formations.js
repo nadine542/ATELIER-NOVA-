@@ -245,7 +245,7 @@
       nom: "Infographie",
       domaine: "graphisme",
       description: "Maîtriser les logiciels de création graphique pour produire affiches, supports et visuels.",
-      image: "infographie.jpg",
+      image: "Infographie.jpg",
       duree: 8,
       prix: 50000,
       statut: "open",
